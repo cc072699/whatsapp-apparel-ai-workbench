@@ -1,0 +1,106 @@
+{
+  "id": "customer-profile-extract",
+  "pluginKey": "@official-plugins/ai-text-to-json",
+  "pluginVersion": "1.0.26",
+  "name": "客户档案与询盘要素提取",
+  "description": "从WhatsApp会话中提取客户画像、询盘规格、目标数量、报价需求与跟进阶段，用于同步多维表格与快速算价",
+  "icon": "",
+  "paramsSchema": {
+    "required": [
+      "chatText"
+    ],
+    "order": [
+      "chatText"
+    ],
+    "type": "object",
+    "properties": {
+      "chatText": {
+        "type": "string",
+        "description": "WhatsApp客户聊天记录原文与上下文"
+      }
+    }
+  },
+  "formValue": {
+    "prompt": "请从以下外贸/销售WhatsApp聊天记录中提取结构化客户档案与询盘要素。只依据聊天事实提取，未提及的字符串填“待确认”，数字填0，布尔值填false。不要把销售方（out）自报的内容误当成客户公司信息。\n\n聊天记录：\n{{input.chatText}}",
+    "jsonStructure": [
+      {
+        "paramType": "String",
+        "paramDescription": "客户称呼或联系人姓名",
+        "name": "customerName"
+      },
+      {
+        "name": "company",
+        "paramType": "String",
+        "paramDescription": "客户公司或品牌名称，未提及填待确认"
+      },
+      {
+        "name": "country",
+        "paramType": "String",
+        "paramDescription": "国家、地区或目标市场，未提及填待确认"
+      },
+      {
+        "name": "contactHandle",
+        "paramType": "String",
+        "paramDescription": "客户账号、手机号或邮箱标识，未提及填待确认"
+      },
+      {
+        "paramDescription": "询盘产品品类或款式名称，未提及填待确认",
+        "name": "category",
+        "paramType": "String"
+      },
+      {
+        "paramType": "String",
+        "paramDescription": "已确认规格要求汇总（材质面料、克重、颜色、尺码、Logo工艺、包装等）",
+        "name": "specSummary"
+      },
+      {
+        "name": "targetQty",
+        "paramType": "Number",
+        "paramDescription": "客户预计采购数量（纯数字，未提及填0）"
+      },
+      {
+        "paramDescription": "客户提及的目标价或预算（保留币种与单位，未提及填待确认）",
+        "name": "targetPrice",
+        "paramType": "String"
+      },
+      {
+        "name": "tradeTerm",
+        "paramType": "String",
+        "paramDescription": "贸易条款或交付方式（如EXW、FOB、DDP、快递，未提及填待确认）"
+      },
+      {
+        "paramDescription": "当前跟进阶段（需求沟通、询价报价、打样开发、异议洽谈、大货生产、售后跟进）",
+        "name": "stage",
+        "paramType": "String"
+      },
+      {
+        "name": "coreDemand",
+        "paramType": "String",
+        "paramDescription": "客户当前最核心的一句话诉求"
+      },
+      {
+        "paramType": "String",
+        "paramDescription": "当前影响报价或推进的关键缺失信息（最多3点，顿号分隔）",
+        "name": "missingPoints"
+      },
+      {
+        "paramDescription": "客户当前是否正在询问价格、起订量或索要报价单",
+        "name": "quoteNeeded",
+        "paramType": "Boolean"
+      },
+      {
+        "paramType": "String",
+        "paramDescription": "建议业务员下一步具体跟进动作",
+        "name": "nextAction"
+      }
+    ],
+    "modelID": "2015",
+    "modelParams": {
+      "temperature": 0.2,
+      "maxTokens": 1000
+    }
+  },
+  "createdAt": 1793400000000,
+  "updatedAt": 1794724057291,
+  "createdBy": 0
+}

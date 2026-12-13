@@ -1,0 +1,97 @@
+{
+  "id": "sample_clothing_material_library_1",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "样衣素材库数据表",
+  "description": "连接飞书多维表格样衣素材库，支持样衣数据的查询、新增和更新操作",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "fields": [
+      {
+        "id": "fldEFwJKq6",
+        "name": "领型",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldFqtvjeP",
+        "name": "工艺细节",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fld9NoZ3al",
+        "name": "样衣编号",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fld6xQdxTq",
+        "name": "颜色",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldlaXcl0i",
+        "name": "袖型",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fld8gxE2SE",
+        "name": "款式描述",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldJRlWURV",
+        "name": "创建时间",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldARw37oj",
+        "name": "样衣图片",
+        "type": 17,
+        "bizType": "Attachment",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldepRpWeq",
+        "name": "品类",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fld41tfTqX",
+        "name": "面料",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      }
+    ],
+    "appToken": "N83XbyxrUajMWusFi0OcC7NXnfT",
+    "tableID": "tblEzFk3eTo3tDOw"
+  },
+  "createdAt": 1792550803484,
+  "updatedAt": 1792553859371
+}

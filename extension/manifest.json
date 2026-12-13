@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp 外贸销售协同助手",
+  "version": "1.0.0",
+  "description": "采集 WhatsApp 当前会话和聊天档案，在本地销售协同工作台中完成分析、背调、报价与客户跟进。",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "http://127.0.0.1:3100/*",
+    "http://localhost:3100/*",
+    "http://localhost:5173/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WhatsApp 销售协同助手"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "wa-main-hook.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "collector-core.js",
+        "quote-engine.js",
+        "whatsapp-content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "http://127.0.0.1:3100/*",
+        "http://localhost:3100/*",
+        "http://localhost:5173/*"
+      ],
+      "js": [
+        "app-bridge.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sample_clothing_ai_revision_1",
+  "pluginKey": "@official-plugins/ai-image-to-image",
+  "pluginVersion": "1.0.23",
+  "name": "样衣 AI 智能改款",
+  "description": "基于原始样衣图片和客户修改要求，生成服装改款效果图，支持上传参考图案/Logo辅助改款，保留原始样衣核心版型特征",
+  "icon": "",
+  "paramsSchema": {
+    "required": [
+      "images",
+      "modification_requirements"
+    ],
+    "type": "object",
+    "properties": {
+      "images": {
+        "type": "array",
+        "format": "plugin-image-url",
+        "items": {
+          "type": "string"
+        },
+        "description": "原始图片与可选参考图，按顺序传入"
+      },
+      "modification_requirements": {
+        "type": "string",
+        "description": "具体改款要求，例如：将颜色改为红色、将胸前图案替换为参考Logo等"
+      },
+      "output_ratio": {
+        "type": "string",
+        "enum": [
+          "1:1",
+          "4:3",
+          "3:4",
+          "16:9",
+          "9:16",
+          "3:2",
+          "2:3"
+        ],
+        "default": "1:1",
+        "description": "按底图尺寸选择最接近的受支持画幅比例"
+      }
+    }
+  },
+  "formValue": {
+    "prompt": "{{input.modification_requirements}}",
+    "ratio": "{{input.output_ratio}}",
+    "referenceImages": "{{input.images}}",
+    "watermark": false
+  },
+  "createdAt": 1792550779717,
+  "updatedAt": 1792550779717
+}

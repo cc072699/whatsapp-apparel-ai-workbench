@@ -1,0 +1,30 @@
+{
+  "id": "sales-web-search",
+  "pluginKey": "@official-plugins/ai-search-summary",
+  "pluginVersion": "1.0.14",
+  "name": "外贸与行业联网核实",
+  "description": "联网搜索客户品牌背景、海外面料与质检标准、贸易术语、目的港规定或市场参考信息，并提炼成可直接辅助回复的要点",
+  "paramsSchema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "需要联网检索的关键词或问题（最长500字）"
+      },
+      "instruction": {
+        "type": "string",
+        "description": "结果的整理要求与业务侧重点"
+      }
+    },
+    "required": [
+      "query",
+      "instruction"
+    ]
+  },
+  "formValue": {
+    "query": "{{input.query}}",
+    "instruction": "{{input.instruction}}"
+  },
+  "createdAt": 1793400000000,
+  "updatedAt": 1793400000000
+}

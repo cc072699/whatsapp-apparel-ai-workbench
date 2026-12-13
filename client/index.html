@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.svg">
+  <title>WhatsApp 外贸销售协同工作台</title>
+  <script>
+    try {
+      var raw = '{{{__platform__}}}';
+      window.__platform__ = raw.startsWith('{') ? JSON.parse(raw) : { env: 'local' };
+    } catch (e) {
+      window.__platform__ = { env: 'local' };
+    }
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/index.tsx"></script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+{
+  "id": "customer_digest_notify",
+  "pluginKey": "@official-plugins/send-feishu-message",
+  "pluginVersion": "1.0.34",
+  "name": "客户跟进总结推送",
+  "description": "定时把客户跟进总结以飞书卡片发送给对应业务人员，用于每天 09:00 与 18:00 把客户跟进总结卡片推送给客户所属业务人员本人。",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/feishu_message.svg",
+  "paramsSchema": {
+    "type": "object",
+    "properties": {
+      "receiverUserIds": {
+        "type": "array",
+        "description": "接收人的妙搭 userId 数组，每次按客户归属人传入",
+        "items": {
+          "type": "string",
+          "description": "妙搭用户 ID"
+        }
+      },
+      "cardTitle": {
+        "type": "string",
+        "description": "飞书卡片标题"
+      },
+      "cardContent": {
+        "type": "string",
+        "description": "飞书卡片正文 markdown，最长 4500 字符"
+      }
+    },
+    "required": [
+      "receiverUserIds",
+      "cardTitle",
+      "cardContent"
+    ]
+  },
+  "formValue": {
+    "title": {
+      "title": "{{input.cardTitle}}",
+      "titleColor": "wathet"
+    },
+    "content": "{{input.cardContent}}",
+    "receiverUserList": "{{input.receiverUserIds}}",
+    "sender": "bot",
+    "buttons": [],
+    "receiverGroupList": []
+  },
+  "createdAt": 1794725451983,
+  "updatedAt": 1794725451983,
+  "createdBy": 0
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sample_clothing_image_matting_1",
+  "pluginKey": "@official-plugins/ai-image-matting",
+  "pluginVersion": "1.0.9",
+  "name": "样衣图片抠图",
+  "description": "支持样衣图片去背景和用户指定区域消除修复，用于AI图片编辑器的「去背景」和「消除」功能",
+  "icon": "",
+  "paramsSchema": {
+    "type": "object",
+    "properties": {
+      "image_url": {
+        "type": "array",
+        "format": "plugin-image-url",
+        "description": "需要处理的样衣图片URL",
+        "items": {
+          "type": "string"
+        }
+      },
+      "matting_type": {
+        "type": "array",
+        "description": "抠图类型：background(去背景)、custom(自定义消除指定区域)",
+        "items": {
+          "type": "string"
+        }
+      },
+      "custom_requirement": {
+        "type": "string",
+        "description": "自定义抠图要求，描述需要消除的具体区域内容"
+      }
+    },
+    "required": [
+      "image_url"
+    ]
+  },
+  "formValue": {
+    "image": "{{input.image_url}}",
+    "mattingType": "{{input.matting_type}}",
+    "customRequirement": "{{input.custom_requirement}}"
+  },
+  "createdAt": 1792562650587,
+  "updatedAt": 1792562650587
+}

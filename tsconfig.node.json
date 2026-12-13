@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "strict": false,
+    "sourceMap": true,
+    "baseUrl": "./",
+    "outDir": "./dist",
+    "paths": {
+      "@server/*": ["server/*"],
+      "@shared/*": ["shared/*"],
+      "@lark-apaas/fullstack-nestjs-core": ["local-runtime/server-core/index.ts"]
+    }
+  },
+  "include": ["server/**/*", "shared/**/*.ts", "local-runtime/server-core/**/*"],
+  "exclude": ["node_modules", "dist", "client", "**/*.spec.ts"]
+}

@@ -1,0 +1,11 @@
+.sample-module {
+  --muted-foreground: hsl(215 18% 38%);
+  font-size: 14px;
+}
+
+.sample-module .min-h-screen { min-height: 100%; }
+.sample-module h1 { font-size: 20px; }
+.sample-module .text-xs { font-size: 13px; }
+.sample-module .md\:py-12 { padding-block: 20px; }
+.sample-module .md\:py-10 { padding-block: 20px; }
+.sample-module .aspect-\[3\/4\] { aspect-ratio: 1 / 1; }

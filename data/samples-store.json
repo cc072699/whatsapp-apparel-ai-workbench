@@ -1,0 +1,274 @@
+[
+  {
+    "id": "rec_gm_01",
+    "record": {
+      "样衣编号": "SP-TR310-01",
+      "品类": "风衣",
+      "颜色": "卡其色",
+      "领型": "翻领",
+      "袖型": "长袖",
+      "面料": "310GSM 60/2高支高密防水全棉华达呢",
+      "工艺细节": "双排扣、天然牛角扣、防风枪挡、腰带可调节、全里衬精工包边",
+      "款式描述": "欧标经典双排扣卡其防风风衣，3D 隐形人台立体剪裁，支持杜邦 Teflon 三防拒水整理与定制提花里布（对应核价编码 OEM-TR-310）。",
+      "创建时间": 1765650016000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-trench-khaki.jpg", "tmpUrl": "/api/local-files/samples/gm-trench-khaki.jpg", "name": "gm-trench-khaki.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_02",
+    "record": {
+      "样衣编号": "SP-BZWO-02",
+      "品类": "西装",
+      "颜色": "藏蓝色",
+      "领型": "翻领",
+      "袖型": "长袖",
+      "面料": "50% 澳洲美利奴羊毛精纺混纺呢",
+      "工艺细节": "单排两粒扣、立体归拔肩型、半毛衬工艺、宾霸铜氨丝透气里布",
+      "款式描述": "高端单排扣精纺羊毛商务西装外套，肩线挺括饱满，支持品牌定制织唛与袖衩真开扣眼（对应核价编码 OEM-BZ-WO）。",
+      "创建时间": 1765650015000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-blazer-navy.jpg", "tmpUrl": "/api/local-files/samples/gm-blazer-navy.jpg", "name": "gm-blazer-navy.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_03",
+    "record": {
+      "样衣编号": "SP-WJ3L-03",
+      "品类": "冲锋衣",
+      "颜色": "黑色",
+      "领型": "连帽",
+      "袖型": "长袖",
+      "面料": "三层压胶防水透气复合面料 (15000mm/15000g)",
+      "工艺细节": "全接缝18mm热封压胶、YKK AquaGuard 防水拉链、立体防风帽檐",
+      "款式描述": "高山级 3L 硬壳防水冲锋衣，激光裁片与无痕热压胸袋，支持户外品牌全套功能吊牌定制（对应核价编码 OEM-WJ-3L）。",
+      "创建时间": 1765650014000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-shell-black.jpg", "tmpUrl": "/api/local-files/samples/gm-shell-black.jpg", "name": "gm-shell-black.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_04",
+    "record": {
+      "样衣编号": "SP-DN90-04",
+      "品类": "羽绒服",
+      "颜色": "黑色",
+      "领型": "立领",
+      "袖型": "长袖",
+      "面料": "高密防风防泼水哑光尼龙 + 欧标90%白鸭绒(650+FP)",
+      "工艺细节": "四层防钻绒内胆结构、隐藏式门襟拉链、防风松紧袖口、RDS认证羽绒",
+      "款式描述": "冬季高蓬松度 90 白鸭绒防风立领羽绒服，充绒饱满均匀，支持 RDS 人道羽绒认证吊牌出口欧美（对应核价编码 OEM-DN-90）。",
+      "创建时间": 1765650013000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-puffer-black.jpg", "tmpUrl": "/api/local-files/samples/gm-puffer-black.jpg", "name": "gm-puffer-black.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_05",
+    "record": {
+      "样衣编号": "SP-VJ650-05",
+      "品类": "夹克",
+      "颜色": "墨绿色",
+      "领型": "立领",
+      "袖型": "长袖",
+      "面料": "650GSM 高克重麦尔登羊毛呢大身 + 奶油白摔纹头层牛皮袖",
+      "工艺细节": "双色条纹高密横机罗纹、珍珠烤漆四合扣、皮滚边斜插袋、菱格夹棉内里",
+      "款式描述": "美式学院风重磅羊毛拼真皮袖棒球夹克，潮牌秋冬高客单主力款，支持胸背大型毛巾绣章仔定制（对应核价编码 OEM-VJ-650）。",
+      "创建时间": 1765650012000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-varsity-forest.jpg", "tmpUrl": "/api/local-files/samples/gm-varsity-forest.jpg", "name": "gm-varsity-forest.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_06",
+    "record": {
+      "样衣编号": "SP-DJ135-06",
+      "品类": "夹克",
+      "颜色": "深蓝色",
+      "领型": "翻领",
+      "袖型": "长袖",
+      "面料": "13.5oz 纯棉赤耳重磅丹宁牛仔布",
+      "工艺细节": "红铜工字扣、双胸翻盖袋、撞色琥珀金粗线明辑线、酵素普洗固色",
+      "款式描述": "经典 Type-III 廓形重磅赤耳牛仔工装夹克，骨位挺括，支持定制刻字五金扣与复古水洗做旧（对应核价编码 OEM-DJ-135）。",
+      "创建时间": 1765650011000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-denim-indigo.jpg", "tmpUrl": "/api/local-files/samples/gm-denim-indigo.jpg", "name": "gm-denim-indigo.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_07",
+    "record": {
+      "样衣编号": "SP-FL300-07",
+      "品类": "夹克",
+      "颜色": "军绿色",
+      "领型": "立领",
+      "袖型": "长袖",
+      "面料": "300GSM 双刷双摇抗起球摇粒绒 (支持 GRS 再生涤纶)",
+      "工艺细节": "左胸梭织塔丝隆异材质贴袋、纵向拉链袋、全开襟防风拉链、抗静电整理",
+      "款式描述": "户外机能风立领双面摇粒绒保暖夹克，轻盈锁温不起球，支持 GRS 再生环保吊牌定制（对应核价编码 OEM-FL-300）。",
+      "创建时间": 1765650010000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-fleece-olive.jpg", "tmpUrl": "/api/local-files/samples/gm-fleece-olive.jpg", "name": "gm-fleece-olive.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_08",
+    "record": {
+      "样衣编号": "SP-KN280-08",
+      "品类": "毛衣",
+      "颜色": "卡其色",
+      "领型": "圆领",
+      "袖型": "长袖",
+      "面料": "100% 澳洲超细美利奴羊毛 (12针德国斯托尔精编)",
+      "工艺细节": "防缩可机洗丝光处理、收针转肩成型工艺、高弹力防松弛罗纹领口袖口",
+      "款式描述": "驼色精纺澳洲美利奴羊毛圆领针织衫，手感软糯亲肤不扎，支持电脑横机提花与刺绣标（对应核价编码 OEM-KN-280）。",
+      "创建时间": 1765650009000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-merino-camel.jpg", "tmpUrl": "/api/local-files/samples/gm-merino-camel.jpg", "name": "gm-merino-camel.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_09",
+    "record": {
+      "样衣编号": "SP-SH140-09",
+      "品类": "衬衫",
+      "颜色": "天蓝色",
+      "领型": "衬衫领",
+      "袖型": "长袖",
+      "面料": "140GSM 精梳全棉高支牛津纺",
+      "工艺细节": "18针/寸单针包缝车缝、液氨免烫整理(DP 3.5)、天然深海贝壳扣、领尖暗扣",
+      "款式描述": "经典商务休闲天空蓝牛津纺免烫长袖衬衫，水洗后平整挺括，适合品牌常青款与高端企业定制（对应核价编码 OEM-SH-140）。",
+      "创建时间": 1765650008000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-oxford-blue.jpg", "tmpUrl": "/api/local-files/samples/gm-oxford-blue.jpg", "name": "gm-oxford-blue.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_10",
+    "record": {
+      "样衣编号": "SP-HD420-10",
+      "品类": "连帽卫衣",
+      "颜色": "黑色",
+      "领型": "连帽",
+      "袖型": "落肩袖",
+      "面料": "420GSM 100% 精梳纯棉重磅毛圈卫衣布",
+      "工艺细节": "双层立体无抽绳帽兜、三本针跨缝加固、袋鼠兜打枣加固、成衣预缩水",
+      "款式描述": "欧美街头潮牌主力 420G 重磅落肩连帽卫衣，上身轮廓立体不塌帽，支持发泡刺绣、丝印及炒雪花水洗（对应核价编码 OEM-HD-420）。",
+      "创建时间": 1765650007000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-hoodie-black.jpg", "tmpUrl": "/api/local-files/samples/gm-hoodie-black.jpg", "name": "gm-hoodie-black.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_11",
+    "record": {
+      "样衣编号": "SP-ZH380-11",
+      "品类": "连帽卫衣",
+      "颜色": "浅灰色",
+      "领型": "连帽",
+      "袖型": "长袖",
+      "面料": "380GSM 全棉法式大毛圈 (French Terry)",
+      "工艺细节": "YKK 5号拉丝银金属双开拉链、分体袋鼠贴袋、2x2高弹加密棉氨罗纹",
+      "款式描述": "麻灰重磅全开襟金属拉链连帽卫衣，四季叠穿百搭版型，可与同色系卫裤配成运动套装（对应核价编码 OEM-ZH-380）。",
+      "创建时间": 1765650006000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-ziphoodie-grey.jpg", "tmpUrl": "/api/local-files/samples/gm-ziphoodie-grey.jpg", "name": "gm-ziphoodie-grey.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_12",
+    "record": {
+      "样衣编号": "SP-PL220-12",
+      "品类": "Polo衫",
+      "颜色": "藏蓝色",
+      "领型": "翻领",
+      "袖型": "短袖",
+      "面料": "220GSM 长绒棉六角珠地网眼布",
+      "工艺细节": "定型防卷翘横机扁机领、两粒珠光贝壳扣门襟、前短后长开衩下摆包条",
+      "款式描述": "深藏青精梳珠地网眼商务休闲 Polo 衫，透气挺括久洗不卷领，支持左胸万针平绣与撞色间条领定制（对应核价编码 OEM-PL-220）。",
+      "创建时间": 1765650005000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-polo-navy.jpg", "tmpUrl": "/api/local-files/samples/gm-polo-navy.jpg", "name": "gm-polo-navy.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_13",
+    "record": {
+      "样衣编号": "SP-TS260-13",
+      "品类": "T恤",
+      "颜色": "米白色",
+      "领型": "圆领",
+      "袖型": "落肩袖",
+      "面料": "260GSM 双纱精梳有机纯棉平纹汗布",
+      "工艺细节": "2.8cm加宽二本针高密螺纹领口、通肩压条防变形、硅油柔顺食毛工艺",
+      "款式描述": "暖米白美式 Boxy 廓形重磅落肩圆领短袖 T 恤，高支高密不透肉，支持 DTF 烫画、重工丝印与成衣酵洗（对应核价编码 OEM-TS-260）。",
+      "创建时间": 1765650004000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-boxytee-bone.jpg", "tmpUrl": "/api/local-files/samples/gm-boxytee-bone.jpg", "name": "gm-boxytee-bone.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_14",
+    "record": {
+      "样衣编号": "SP-TS180-14",
+      "品类": "T恤",
+      "颜色": "白色",
+      "领型": "圆领",
+      "袖型": "短袖",
+      "面料": "180GSM 32支精梳全棉柔顺汗布",
+      "工艺细节": "领口包边加固、双针天地线折边、无感烫印主标、抗黄变净白固色",
+      "款式描述": "纯白合体剪裁经典基础圆领短袖 T 恤，亲肤透气性价比极高，14 天快反交期适合大批量出口及活动团单（对应核价编码 OEM-TS-180）。",
+      "创建时间": 1765650003000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-tee-white.jpg", "tmpUrl": "/api/local-files/samples/gm-tee-white.jpg", "name": "gm-tee-white.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_15",
+    "record": {
+      "样衣编号": "SP-CG280-15",
+      "品类": "长裤",
+      "颜色": "深灰色",
+      "领型": "无领",
+      "袖型": "无袖",
+      "面料": "280GSM 高密斜纹精梳棉氨弹力布 (98%棉 2%氨纶)",
+      "工艺细节": "立体风琴侧贴袋配隐藏四合扣、YKK铜齿门襟拉链、膝部人体工学省道、成衣水洗固色",
+      "款式描述": "炭灰微锥形立体剪裁多袋工装休闲长裤，兼顾商务通勤与户外机能感，支持成衣染色（对应核价编码 OEM-CG-280）。",
+      "创建时间": 1765650002000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-cargo-charcoal.jpg", "tmpUrl": "/api/local-files/samples/gm-cargo-charcoal.jpg", "name": "gm-cargo-charcoal.jpg", "type": "image/jpeg" }
+      ]
+    }
+  },
+  {
+    "id": "rec_gm_16",
+    "record": {
+      "样衣编号": "SP-SP320-16",
+      "品类": "长裤",
+      "颜色": "浅灰色",
+      "领型": "无领",
+      "袖型": "无袖",
+      "面料": "320GSM 纯棉拉架抓绒卫衣布",
+      "工艺细节": "高弹宽幅松紧腰头配内藏抽绳、两侧深袋鼠插袋、防松弛束脚罗纹裤口",
+      "款式描述": "浅麻灰重磅垂感束脚运动卫裤，腿型修长利落，可与 380G/420G 卫衣同缸定染组成整套卫衣套装（对应核价编码 OEM-SP-320）。",
+      "创建时间": 1765650001000,
+      "样衣图片": [
+        { "url": "/api/local-files/samples/gm-joggers-ash.jpg", "tmpUrl": "/api/local-files/samples/gm-joggers-ash.jpg", "name": "gm-joggers-ash.jpg", "type": "image/jpeg" }
+      ]
+    }
+  }
+]

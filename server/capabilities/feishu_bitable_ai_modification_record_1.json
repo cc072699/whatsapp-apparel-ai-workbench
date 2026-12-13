@@ -1,0 +1,65 @@
+{
+  "id": "feishu_bitable_ai_modification_record_1",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "AI 改款记录数据表操作",
+  "description": "连接飞书多维表格AI改款记录表，支持查询记录和批量新增记录操作，附件字段支持上传图片",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "N83XbyxrUajMWusFi0OcC7NXnfT",
+    "tableID": "tbljiGDeePx4qP39",
+    "fields": [
+      {
+        "id": "fld2fvsVF8",
+        "name": "关联样衣编号",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldykmnioz",
+        "name": "修改要求",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldTlzsmcJ",
+        "name": "参考图案",
+        "type": 17,
+        "bizType": "Attachment",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldexwnnIS",
+        "name": "生成效果图",
+        "type": 17,
+        "bizType": "Attachment",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldW2oduMZ",
+        "name": "创建时间",
+        "type": 5,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": true
+      },
+      {
+        "id": "fldoR2RkAu",
+        "name": "方案编号",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": true
+      }
+    ]
+  },
+  "createdAt": 1792550802686,
+  "updatedAt": 1792554485020
+}

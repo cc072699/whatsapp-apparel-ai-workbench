@@ -1,0 +1,67 @@
+{
+  "id": "sample_clothing_search_parse_1",
+  "pluginKey": "@official-plugins/ai-text-to-json",
+  "pluginVersion": "1.0.26",
+  "name": "样衣智能搜索解析",
+  "description": "将用户的自然语言样衣搜索文本解析为结构化筛选条件JSON，仅提取明确出现的筛选条件，未提及的维度返回空数组，不编造任何条件",
+  "icon": "",
+  "paramsSchema": {
+    "type": "object",
+    "properties": {
+      "search_text": {
+        "type": "string",
+        "description": "用户输入的自然语言样衣搜索文本"
+      }
+    },
+    "required": [
+      "search_text"
+    ]
+  },
+  "formValue": {
+    "jsonStructure": [
+      {
+        "name": "category",
+        "paramDescription": "品类筛选候选，同义词归一：T-shirt/T恤衫→T恤、帽衫→连帽卫衣，items schema: string(品类名称)",
+        "paramType": "Array"
+      },
+      {
+        "name": "color",
+        "paramDescription": "颜色筛选候选，相近色归一：深藏青→藏蓝色、深蓝色；藏青→藏蓝色；天蓝→天蓝色、浅蓝色，items schema: string(颜色名称)",
+        "paramType": "Array"
+      },
+      {
+        "paramDescription": "领型筛选候选，items schema: string(领型名称)",
+        "paramType": "Array",
+        "name": "collar"
+      },
+      {
+        "name": "sleeve",
+        "paramDescription": "袖型筛选候选，items schema: string(袖型名称)",
+        "paramType": "Array"
+      },
+      {
+        "paramDescription": "面料筛选候选，items schema: string(面料名称)",
+        "paramType": "Array",
+        "name": "fabric"
+      },
+      {
+        "name": "craft",
+        "paramDescription": "工艺筛选候选，同义词归一：胸前图案/胸前印花→印花；绣花→刺绣，items schema: string(工艺名称)",
+        "paramType": "Array"
+      },
+      {
+        "name": "keywords",
+        "paramDescription": "其他关键词，如简约、商务、宽松等风格词，items schema: string(关键词内容)",
+        "paramType": "Array"
+      }
+    ],
+    "modelID": "2015",
+    "modelParams": {
+      "maxTokens": 8192,
+      "temperature": 0.5
+    },
+    "prompt": "你是一位专业的样衣搜索解析专家，负责将用户输入的自然语言样衣搜索文本转换为结构化的筛选条件。\n\n用户搜索文本：{{input.search_text}}\n\n解析规则：\n1. 仅提取文本中明确出现的筛选条件，未提及的维度必须返回空数组\n2. 严格按照同义词和相近色规则进行归一处理，不得自行拓展或编造\n3. 每个维度仅返回符合要求的字符串数组，不得包含其他类型数据\n4. 绝对不允许编造任何用户未提出的筛选条件\n5. 不需要生成任何样衣相关的实际数据，仅生成筛选条件\n\n同义词归一规则：\n- 品类：T-shirt/T恤衫→T恤、帽衫→连帽卫衣\n- 颜色：深藏青→藏蓝色、深蓝色；藏青→藏蓝色；天蓝→天蓝色、浅蓝色\n- 工艺：胸前图案/胸前印花→印花；绣花→刺绣\n\n输出要求：严格按照定义的JSON结构返回，确保所有字段类型正确。"
+  },
+  "createdAt": 1792550789078,
+  "updatedAt": 1792550789078
+}

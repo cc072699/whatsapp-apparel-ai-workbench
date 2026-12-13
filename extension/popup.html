@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WhatsApp 外贸销售协同助手</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div><h1>WhatsApp 外贸销售协同助手</h1><p>多渠道网页询盘 · 本地 AI 协同</p></div><span id="version" class="version"></span></header>
+<main>
+  <section class="status" aria-label="同步状态" aria-live="polite">
+    <div class="status-heading"><span id="indicator" class="dot"></span><strong id="state">正在连接…</strong><button id="sync" class="text-button" type="button">立即同步</button></div>
+    <div id="conversation" class="conversation">等待选择客户会话</div><p id="detail" class="detail">正在读取同步状态</p>
+  </section>
+  <label class="follow" for="auto_follow"><span><strong>自动同步当前会话</strong><small>切换客户后跟随采集；关闭即暂停</small></span><input type="checkbox" id="auto_follow" role="switch"><span class="switch" aria-hidden="true"></span></label>
+  <div class="actions"><button id="open_dock" type="button" class="primary">打开 WhatsApp 侧栏</button><button id="open" type="button">管理后台 ↗</button></div>
+  <p id="feedback" class="feedback" role="status" hidden></p>
+  <section class="help" aria-label="使用说明"><h2>使用说明</h2><ol><li>登录 WhatsApp Web 并保持本地销售工作台（默认 http://127.0.0.1:3100/）打开。</li><li>在工作台的“聊天档案”中一键归档已有聊天。</li><li>选择客户会话，在右侧栏查看跟单分析、报价试算和回复草稿。</li></ol><p>聊天档案保存本机已加载文本及媒体占位标记；原图、语音和文件不会下载。未加载到浏览器的更早历史需要另行补档。</p></section>
+  <details id="settings"><summary>连接与归档设置</summary><div class="settings-body">
+    <label for="app_url">工作台地址</label><input type="url" id="app_url" maxlength="300" placeholder="留空默认 http://127.0.0.1:3100/" autocomplete="off" spellcheck="false"><p class="field-hint">支持本地地址（http://127.0.0.1:3100/）或自部署 HTTPS 地址。</p>
+    <div class="fields"><div><label for="account">账号标识</label><input id="account" maxlength="100" placeholder="默认账号"></div><div><label for="customer">客户编号（选填）</label><input id="customer" maxlength="100" placeholder="如 C001"></div></div>
+    <p class="field-hint">账号标识与客户编号用于手动归档；自动同步按当前账号和会话识别。</p>
+    <div class="settings-actions"><button id="save_settings" type="button">保存连接地址</button><button id="start" type="button">按此标识归档当前会话</button></div>
+  </div></details>
+</main>
+<footer><a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer">WhatsApp 网页版 ↗</a><a id="app_link" target="_blank" rel="noopener noreferrer">当前工作台 ↗</a></footer>
+<script src="popup.js"></script>
+</body></html>
