@@ -3,6 +3,7 @@ import {
   BookOpen,
   Calculator,
   Database,
+  ExternalLink,
   Globe,
   MessageSquareText,
   MessagesSquare,
@@ -10,6 +11,9 @@ import {
   Settings,
   Shirt,
 } from 'lucide-react';
+
+export const PROJECT_MANUAL_URL =
+  'https://gcnmxnk67v98.feishu.cn/docx/NZD1dTdEtoVAIpxZARacYeXRnrg';
 
 export type NavModule =
   | 'workbench'
@@ -159,6 +163,25 @@ export const AppSidebar: React.FC<AppSidebarProps> = ({
           </div>
         ))}
       </nav>
+
+      <div className="shrink-0 px-2.5 pb-2.5">
+        <a
+          href={PROJECT_MANUAL_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          title="在新窗口打开飞书云文档：产品演示、业务闭环与技术架构说明"
+          className="group flex items-center justify-between gap-2 rounded-lg border border-amber-300/45 bg-amber-400/15 px-3 py-2.5 text-white transition-all hover:border-amber-300/80 hover:bg-amber-400/25"
+        >
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 text-[12.5px] font-semibold text-amber-200">
+              <BookOpen className="size-3.5 shrink-0 text-amber-300" />
+              <span className="truncate">项目演示说明书</span>
+            </div>
+            <div className="mt-0.5 truncate text-[11px] text-white/75">飞书云文档 · 点击跳转</div>
+          </div>
+          <ExternalLink className="size-3.5 shrink-0 text-amber-200 transition-transform group-hover:translate-x-0.5" />
+        </a>
+      </div>
 
       <div className="shrink-0 border-t border-white/10 p-3">
         <div className="flex items-center justify-between gap-2">

@@ -371,6 +371,18 @@ const CapturesPage: React.FC = () => {
             </span>
           )}
 
+          <a
+            href="https://gcnmxnk67v98.feishu.cn/docx/NZD1dTdEtoVAIpxZARacYeXRnrg"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="在新窗口打开飞书云文档版《项目产品演示与使用说明》"
+            className="inline-flex h-8 items-center gap-1.5 rounded-md bg-gradient-to-r from-[#0a3a78] to-[#1d4ed8] px-3 text-[12px] font-semibold text-white shadow-xs transition-all hover:brightness-110"
+          >
+            <BookOpen className="size-3.5 shrink-0" />
+            <span>项目演示说明书</span>
+            <ExternalLink className="size-3 shrink-0 opacity-85" />
+          </a>
+
           <AccountMenu />
         </div>
       </header>
