@@ -314,7 +314,7 @@ export class ArchiveMinutesService {
           messageCount: String(sentRows.length),
           transcript,
         });
-      content = this.extractText(result);
+      content = await this.collectText(result);
       if (!content) throw new Error('纪要模型没有返回内容');
     } catch (error: unknown) {
       const message: string = error instanceof Error ? error.message : String(error);
@@ -398,6 +398,35 @@ export class ArchiveMinutesService {
   private day(value: Date): string {
     const beijing = new Date(value.getTime() + 8 * 60 * 60 * 1000);
     return beijing.toISOString().slice(0, 10);
+  }
+
+  private async collectText(result: unknown): Promise<string> {
+    if (
+      result &&
+      typeof result === 'object' &&
+      Symbol.asyncIterator in result &&
+      typeof (result as AsyncIterable<unknown>)[Symbol.asyncIterator] === 'function'
+    ) {
+      let acc = '';
+      for await (const chunk of result as AsyncIterable<unknown>) {
+        if (typeof chunk === 'string') {
+          acc += chunk;
+        } else if (chunk && typeof chunk === 'object') {
+          const obj = chunk as Record<string, unknown>;
+          const piece =
+            typeof obj.content === 'string'
+              ? obj.content
+              : typeof obj.summary === 'string'
+                ? obj.summary
+                : typeof obj.text === 'string'
+                  ? obj.text
+                  : '';
+          acc += piece;
+        }
+      }
+      return acc.trim();
+    }
+    return this.extractText(result);
   }
 
   private extractText(result: unknown): string {
