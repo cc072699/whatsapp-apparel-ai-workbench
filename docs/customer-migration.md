@@ -1,17 +1,17 @@
-# 客户租户迁移记录
+﻿# 客户租户迁移记录
 
 迁移日期：2026-11-05
 
 ## 目标资源
 
 - CLI：客户 CLI，显式 profile `旧部署标识（见源码）`
-- 飞书 CLI 应用：`cli_aa63537cf9389d28`
-- 客户租户域名：`icnokrxuxiqu.feishu.link`
-- 妙搭应用：`app_17hehnq30t9`「WhatsApp飞书业务助手」
+- 飞书 CLI 应用：`<YOUR_FEISHU_APP_ID>`
+- 客户租户域名：`<your-tenant>.feishu.link`
+- 妙搭应用：`<YOUR_APP_ID>`「WhatsApp飞书业务助手」
 - 类型：`full_stack`
 - 源码基线：个人应用仓库提交 `4150089`
 
-现有应用 `app_17hccc2e7pg`「生产协同工作台」未修改、未复用。
+现有应用 `<YOUR_APP_ID>`「生产协同工作台」未修改、未复用。
 
 ## 仓库与发布
 

@@ -1,12 +1,12 @@
-# 多维表格同步设计（客户台账 / 报价记录）
+﻿# 多维表格同步设计（客户台账 / 报价记录）
 
 > 状态：已实施并完成线上写入验收
-> 适用应用：`app_17hehnq30t9`（客户租户 `icnokrxuxiqu`）
+> 适用应用：`<YOUR_APP_ID>`（客户租户 `icnokrxuxiqu`）
 > 说明：Base 已创建并共享给应用；当前客户表已有 2 条真实客户，未写入任何演示数据。
 
 ## 1. 现状结论
 
-- 客户 Base 已创建：`服装业务 · 外贸客户台账`，并已共享给客户 CLI 应用 `cli_aa63537cf9389d28`。
+- 客户 Base 已创建：`服装业务 · 外贸客户台账`，并已共享给客户 CLI 应用 `<YOUR_FEISHU_APP_ID>`。
 - `客户台账`（`tblgZFmW3Jq3GUAP`，19 个字段）与 `报价记录`（`tblQyurkljSkv9N9`，22 个字段）均已建好；客户表当前 2 条真实记录，报价表当前 0 条记录。
 - 后端已接入真实 Bitable API，删除假的 `rec_xxx` 生成逻辑；同步失败会保留错误摘要，不再伪造成功。
 - 线上真实客户 2 条（`cc`、`Liam Carter · 英国服饰品牌`），演示客户 2 条（`cust-sample-*`）与演示报价 2 条（`hq-001`、`hq-002`）不写入正式 Base。
@@ -117,7 +117,7 @@
   `base:record:read`、`base:record:retrieve`、`base:record:create`、`base:record:update`、`base:field:read`、`base:table:read`、`base:app:read`。
 - `records/search` 查询使用 `base:record:retrieve`，不能只用 `base:record:read` 代替。
 - 权限申请入口：
-  `https://open.feishu.cn/page/scope-apply?clientID=cli_aa63537cf9389d28&scopes=base%3Arecord%3Aread%2Cbase%3Arecord%3Aretrieve%2Cbase%3Arecord%3Acreate%2Cbase%3Arecord%3Aupdate%2Cbase%3Afield%3Aread%2Cbase%3Atable%3Aread%2Cbase%3Aapp%3Aread`
+  `https://open.feishu.cn/page/scope-apply?clientID=<YOUR_FEISHU_APP_ID>&scopes=base%3Arecord%3Aread%2Cbase%3Arecord%3Aretrieve%2Cbase%3Arecord%3Acreate%2Cbase%3Arecord%3Aupdate%2Cbase%3Afield%3Aread%2Cbase%3Atable%3Aread%2Cbase%3Aapp%3Aread`
 - 仅授权用户身份（`--as user`）不会让服务端 tenant token 获得权限；两者必须分开核对。
 - 2026-11-06 已使用客户应用身份完成验证：客户表成功写入 2 条真实客户，`cust-sample-*` 未写入；报价表仅有演示报价 `hq-001/hq-002`，同步时正确跳过；重复同步后客户记录数不变。
 

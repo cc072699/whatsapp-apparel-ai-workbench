@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+﻿import React, { useMemo, useState } from 'react';
 import {
   ArrowUpDown,
   Calculator,
@@ -83,7 +83,7 @@ function displayIdentifier(value: string): string {
 }
 
 const BITABLE_SCOPE_APPLY_URL =
-  'https://open.feishu.cn/page/scope-apply?clientID=cli_aa63537cf9389d28&scopes=base%3Arecord%3Aread%2Cbase%3Arecord%3Acreate%2Cbase%3Arecord%3Aupdate%2Cbase%3Afield%3Aread%2Cbase%3Atable%3Aread';
+  'https://open.feishu.cn/page/scope-apply?clientID=<YOUR_FEISHU_APP_ID>&scopes=base%3Arecord%3Aread%2Cbase%3Arecord%3Acreate%2Cbase%3Arecord%3Aupdate%2Cbase%3Afield%3Aread%2Cbase%3Atable%3Aread';
 
 type SortField = 'code' | 'status' | 'category' | 'time' | 'owner' | 'qty' | 'amount';
 type SortOrder = 'asc' | 'desc';
